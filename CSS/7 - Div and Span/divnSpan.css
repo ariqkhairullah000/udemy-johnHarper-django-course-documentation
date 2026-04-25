@@ -1,0 +1,19 @@
+body {
+  background-color: #e5f2fa;
+}
+
+h1 {
+  text-align: center;
+}
+
+p {
+  text-indent: 30px;
+}
+
+.colorGreen {
+  background-color: green;
+}
+
+#colorYellow {
+  background-color: yellow;
+}

@@ -1,0 +1,13 @@
+body {
+  background-color: aqua;
+}
+
+h1 {
+  color: orange;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+p {
+  font-size: 30px;
+}

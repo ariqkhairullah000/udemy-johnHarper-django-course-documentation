@@ -1,0 +1,53 @@
+body {
+  background-color: pink;
+}
+
+.mainBox {
+  background-color: white;
+  width: 400px;
+  margin: 0 auto;
+  border-radius: 30px;
+  padding-bottom: 60px;
+}
+
+.headBox {
+  font-family: "Courier New", Courier, monospace;
+  text-align: center;
+  color: white;
+  background-color: darkred;
+  border-top-left-radius: 30px;
+  border-top-right-radius: 30px;
+}
+
+.inputPayment {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.formBox {
+  padding-left: 15px;
+}
+
+.numPeople {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.tipSec {
+  display: flex;
+  justify-content: center;
+}
+
+button {
+  width: 200px;
+  height: 60px;
+  background-color: darkred;
+  color: white;
+  font: bold;
+  font-size: 15px;
+}
+.totalTip {
+  display: flex;
+  justify-content: center;
+}

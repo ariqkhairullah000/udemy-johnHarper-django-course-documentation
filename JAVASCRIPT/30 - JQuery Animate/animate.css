@@ -1,0 +1,16 @@
+.box {
+  background-color: yellow;
+  width: 80px;
+  height: 80px;
+  opacity: 0.1;
+  margin: 20px;
+  position: relative;
+}
+.box2 {
+  background-color: yellow;
+  width: 80px;
+  height: 80px;
+  opacity: 0.1;
+  margin: 20px;
+  position: relative;
+}

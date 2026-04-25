@@ -1,0 +1,39 @@
+body {
+  background-color: black;
+}
+
+h1 {
+  text-align: center;
+  color: white;
+  font-size: 50px;
+}
+
+.smallBox {
+  background-color: blue;
+  width: 150px;
+  height: 10px;
+
+  position: relative;
+  left: 115px;
+  top: 20px;
+}
+
+.mediumBox {
+  background-color: purple;
+  width: 150px;
+  height: 20px;
+
+  position: relative;
+  left: 225px;
+  top: 40px;
+}
+
+.largeBox {
+  background-color: green;
+  width: 150px;
+  height: 40px;
+
+  position: relative;
+  left: 335px;
+  top: 60px;
+}

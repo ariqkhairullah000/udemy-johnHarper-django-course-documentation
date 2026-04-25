@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Online Dictionary</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
+  </head>
+  <body>
+    <h1>Online Dictionary Have Fun!</h1>
+    <br />
+    <form method="POST" action="{% url 'dashboard' %}">
+      {% csrf_token %}
+      <div class="form-group"><input type="text" name="letter" placeholder="Letter.." /><br /></div>
+      <div class="form-group"><input type="text" name="word" placeholder="Word.." /><br /></div>
+      <div class="form-group"><input type="text" name="definition" placeholder="Definition.." /><br /></div>
+      <div class="form-group"><input type="text" name="example" placeholder="Example.." /></div>
+      <br />
+      <input type="submit" value="Submit" class="btn btn-primary" />
+    </form>
+    <br />
+
+    <h1>So far we have</h1>
+    <ul>
+      {% for item in all_items %}
+      <li>
+        <a href="{% url 'detail' item.id %}"> {{ item.letter }} </a>
+      </li>
+      {% endfor %}
+    </ul>
+  </body>
+</html>

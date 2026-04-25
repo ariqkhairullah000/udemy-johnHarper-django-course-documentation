@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Number Guessing Game</title>
+
+    <link rel="stylesheet" href="NGG.css" />
+  </head>
+  <body>
+    <div class="mainBox">
+      <div class="headBox">
+        <h1>Number Guessing Game</h1>
+      </div>
+      <div class="difficulyBox">
+        <div class="buttonDiff" id="easyDiff" onclick="easyDiff()">
+          <p>EASY</p>
+        </div>
+        <div class="buttonDiff" id="mediumDiff" onclick="mediumDiff()">
+          <p>MEDIUM</p>
+        </div>
+        <div class="buttonDiff" id="hardDiff" onclick="hardDiff()">
+          <p>HARD</p>
+        </div>
+      </div>
+      <div class="output">
+        <p>Choose the number between:</p>
+        <p id="topP">Place Holder</p>
+        <input type="text" placeholder="Guess Here!" id="userInput" />
+        <p id="bottomP">Place Holder</p>
+        <p id="bottomBP"></p>
+      </div>
+    </div>
+
+    <script src="NGG.js"></script>
+  </body>
+</html>

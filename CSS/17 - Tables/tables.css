@@ -1,0 +1,19 @@
+table,
+th,
+td {
+  border: 2px solid black;
+  border-collapse: collapse;
+}
+
+th {
+  padding: 20px;
+  background-color: white;
+}
+
+tr {
+  background-color: lightblue;
+}
+
+tr:hover {
+  background-color: grey;
+}

@@ -1,0 +1,3 @@
+function dateButton() {
+  alert(Date());
+}

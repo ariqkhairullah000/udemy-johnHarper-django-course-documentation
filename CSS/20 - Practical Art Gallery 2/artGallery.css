@@ -1,0 +1,67 @@
+body {
+  background-color: purple;
+  color: gold;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+h1 {
+  border: 5px solid pink;
+  border-radius: 10px;
+
+  text-align: center;
+}
+
+img {
+  width: 100px;
+  height: auto;
+  filter: grayscale(100%);
+}
+
+img:hover {
+  filter: grayscale(0%);
+}
+
+.painting:hover .titles > p {
+  display: inline;
+}
+
+.titles > p {
+  float: left;
+  padding-right: 40px;
+  display: none;
+}
+
+.desc {
+  background-color: grey;
+  height: 150px;
+  padding: 10px;
+}
+
+.painting {
+  border: 5px solid pink;
+  padding: 50px;
+  margin: 20px;
+}
+
+.yap {
+  height: 300px;
+  width: 300px;
+  background-color: red;
+  padding: 20px;
+  position: relative;
+  left: 40px;
+}
+
+.copyright {
+  background-color: red;
+  width: 250px;
+  position: relative;
+  bottom: 0px;
+  left: 0px;
+}
+
+.fixedButton {
+  position: fixed;
+  bottom: 2px;
+  right: 2px;
+}

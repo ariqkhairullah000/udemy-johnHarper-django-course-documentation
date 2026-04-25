@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Input and Output</title>
+
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'main.css'%}" />
+  </head>
+  <body>
+    <h1>FORMS</h1>
+    <a href="{% url 'result' %}">click here</a>
+
+    <form action="{% url 'result' %}">
+      {% csrf_token %}
+      <input type="text" name="user_input" />
+      <input type="submit" value="click me" />
+    </form>
+  </body>
+</html>

@@ -1,0 +1,12 @@
+img {
+  width: 100px;
+  height: auto;
+}
+
+.leftImg {
+  float: left;
+}
+
+.rightImg {
+  float: right;
+}

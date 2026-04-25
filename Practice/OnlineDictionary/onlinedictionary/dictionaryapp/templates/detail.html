@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>This is a Detail from Your letter</h1>
+
+    <h2>Your letter is: {{item.letter}}</h2>
+    <h2>Your Word is: {{item.word}}</h2>
+    <h2>Your Definition of the letter is: {{item.definition}}</h2>
+    <h2>Your Example of the word is: {{item.example}}</h2>
+
+    <a href="{% url 'dashboard' %}">Back</a>
+  </body>
+</html>

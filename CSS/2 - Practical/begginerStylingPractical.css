@@ -1,0 +1,27 @@
+h1 {
+  color: white;
+  background-color: black;
+}
+
+p {
+  color: white;
+  background-color: grey;
+}
+
+ol {
+  color: aqua;
+  background-color: chocolate;
+  border: 7px solid black;
+}
+
+img {
+  width: 220px;
+  height: 150px;
+  border: 3px solid grey;
+}
+
+table,
+th,
+td {
+  border: 3px solid pink;
+}
